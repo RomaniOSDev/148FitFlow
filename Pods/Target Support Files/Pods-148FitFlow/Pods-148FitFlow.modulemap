@@ -1,0 +1,6 @@
+framework module Pods_148FitFlow {
+  umbrella header "Pods-148FitFlow-umbrella.h"
+
+  export *
+  module * { export * }
+}

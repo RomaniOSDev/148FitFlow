@@ -3,33 +3,65 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		306980E32FB34A9800EF45FD /* FitFlowRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980B72FB34A9800EF45FD /* FitFlowRootView.swift */; };
+		306980E42FB34A9800EF45FD /* FitFlowStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980B82FB34A9800EF45FD /* FitFlowStore.swift */; };
+		306980E52FB34A9800EF45FD /* FitFlowExternalURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980BA2FB34A9800EF45FD /* FitFlowExternalURL.swift */; };
+		306980E62FB34A9800EF45FD /* FitFlowTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980BC2FB34A9800EF45FD /* FitFlowTheme.swift */; };
+		306980E72FB34A9800EF45FD /* CouponScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980BF2FB34A9800EF45FD /* CouponScreen.swift */; };
+		306980E82FB34A9800EF45FD /* EventEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980C12FB34A9800EF45FD /* EventEditorScreen.swift */; };
+		306980E92FB34A9800EF45FD /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980C32FB34A9800EF45FD /* HomeScreen.swift */; };
+		306980EA2FB34A9800EF45FD /* LivePlanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980C52FB34A9800EF45FD /* LivePlanScreen.swift */; };
+		306980EB2FB34A9800EF45FD /* MenuScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980C72FB34A9800EF45FD /* MenuScreen.swift */; };
+		306980EC2FB34A9800EF45FD /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980C92FB34A9800EF45FD /* OnboardingFlowView.swift */; };
+		306980ED2FB34A9800EF45FD /* WorkoutEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980CC2FB34A9800EF45FD /* WorkoutEditorScreen.swift */; };
+		306980EE2FB34A9800EF45FD /* WorkoutsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980CD2FB34A9800EF45FD /* WorkoutsScreen.swift */; };
+		306980EF2FB34A9800EF45FD /* FitFlowComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980D02FB34A9800EF45FD /* FitFlowComponents.swift */; };
+		306980F02FB34A9800EF45FD /* WorkoutCardViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980D12FB34A9800EF45FD /* WorkoutCardViews.swift */; };
+		306980F12FB34A9800EF45FD /* FitFlowModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980D32FB34A9800EF45FD /* FitFlowModels.swift */; };
+		306980F22FB34A9800EF45FD /* FitFlowAuxiliaryScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980D52FB34A9800EF45FD /* FitFlowAuxiliaryScreens.swift */; };
+		306980F32FB34A9800EF45FD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980D82FB34A9800EF45FD /* AppDelegate.swift */; };
+		306980F42FB34A9800EF45FD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980DA2FB34A9800EF45FD /* ContentView.swift */; };
+		306980F52FB34A9800EF45FD /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980E02FB34A9800EF45FD /* SceneDelegate.swift */; };
+		306980F62FB34A9800EF45FD /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306980E12FB34A9800EF45FD /* ViewController.swift */; };
+		306980F72FB34A9800EF45FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 306980D92FB34A9800EF45FD /* Assets.xcassets */; };
+		306980F92FB34A9800EF45FD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 306980DD2FB34A9800EF45FD /* LaunchScreen.storyboard */; };
+		306980FA2FB34A9800EF45FD /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 306980DF2FB34A9800EF45FD /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		302047802FAB603000A1DCA4 /* 148FitFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 148FitFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		306980B72FB34A9800EF45FD /* FitFlowRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowRootView.swift; sourceTree = "<group>"; };
+		306980B82FB34A9800EF45FD /* FitFlowStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowStore.swift; sourceTree = "<group>"; };
+		306980BA2FB34A9800EF45FD /* FitFlowExternalURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowExternalURL.swift; sourceTree = "<group>"; };
+		306980BC2FB34A9800EF45FD /* FitFlowTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowTheme.swift; sourceTree = "<group>"; };
+		306980BF2FB34A9800EF45FD /* CouponScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CouponScreen.swift; sourceTree = "<group>"; };
+		306980C12FB34A9800EF45FD /* EventEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventEditorScreen.swift; sourceTree = "<group>"; };
+		306980C32FB34A9800EF45FD /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		306980C52FB34A9800EF45FD /* LivePlanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePlanScreen.swift; sourceTree = "<group>"; };
+		306980C72FB34A9800EF45FD /* MenuScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuScreen.swift; sourceTree = "<group>"; };
+		306980C92FB34A9800EF45FD /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		306980CC2FB34A9800EF45FD /* WorkoutEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEditorScreen.swift; sourceTree = "<group>"; };
+		306980CD2FB34A9800EF45FD /* WorkoutsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutsScreen.swift; sourceTree = "<group>"; };
+		306980D02FB34A9800EF45FD /* FitFlowComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowComponents.swift; sourceTree = "<group>"; };
+		306980D12FB34A9800EF45FD /* WorkoutCardViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutCardViews.swift; sourceTree = "<group>"; };
+		306980D32FB34A9800EF45FD /* FitFlowModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowModels.swift; sourceTree = "<group>"; };
+		306980D52FB34A9800EF45FD /* FitFlowAuxiliaryScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitFlowAuxiliaryScreens.swift; sourceTree = "<group>"; };
+		306980D82FB34A9800EF45FD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		306980D92FB34A9800EF45FD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		306980DA2FB34A9800EF45FD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		306980DB2FB34A9800EF45FD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		306980DC2FB34A9800EF45FD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		306980DE2FB34A9800EF45FD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		306980E02FB34A9800EF45FD /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		306980E12FB34A9800EF45FD /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A26AA45075A5B9347985C033 /* Pods-148FitFlow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-148FitFlow.release.xcconfig"; path = "Target Support Files/Pods-148FitFlow/Pods-148FitFlow.release.xcconfig"; sourceTree = "<group>"; };
+		AE65CADAC85FB92C11C61AC2 /* Pods_148FitFlow.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_148FitFlow.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7E2BFAAC0078523E2C04646 /* Pods-148FitFlow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-148FitFlow.debug.xcconfig"; path = "Target Support Files/Pods-148FitFlow/Pods-148FitFlow.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		302047922FAB603100A1DCA4 /* Exceptions for "148FitFlow" folder in "148FitFlow" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 3020477F2FAB603000A1DCA4 /* 148FitFlow */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		302047822FAB603000A1DCA4 /* 148FitFlow */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				302047922FAB603100A1DCA4 /* Exceptions for "148FitFlow" folder in "148FitFlow" target */,
-			);
-			path = 148FitFlow;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3020477D2FAB603000A1DCA4 /* Frameworks */ = {
@@ -45,8 +77,10 @@
 		302047772FAB603000A1DCA4 = {
 			isa = PBXGroup;
 			children = (
-				302047822FAB603000A1DCA4 /* 148FitFlow */,
+				306980E22FB34A9800EF45FD /* 148FitFlow */,
 				302047812FAB603000A1DCA4 /* Products */,
+				FEE29C8460C623BDE12C00EB /* Pods */,
+				73DA12A3A8519E87486DBC09 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +92,190 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		306980B92FB34A9800EF45FD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				306980B72FB34A9800EF45FD /* FitFlowRootView.swift */,
+				306980B82FB34A9800EF45FD /* FitFlowStore.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		306980BB2FB34A9800EF45FD /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				306980BA2FB34A9800EF45FD /* FitFlowExternalURL.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		306980BD2FB34A9800EF45FD /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				306980BC2FB34A9800EF45FD /* FitFlowTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		306980BE2FB34A9800EF45FD /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				306980B92FB34A9800EF45FD /* App */,
+				306980BB2FB34A9800EF45FD /* Config */,
+				306980BD2FB34A9800EF45FD /* Theme */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		306980C02FB34A9800EF45FD /* Coupon */ = {
+			isa = PBXGroup;
+			children = (
+				306980BF2FB34A9800EF45FD /* CouponScreen.swift */,
+			);
+			path = Coupon;
+			sourceTree = "<group>";
+		};
+		306980C22FB34A9800EF45FD /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				306980C12FB34A9800EF45FD /* EventEditorScreen.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		306980C42FB34A9800EF45FD /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				306980C32FB34A9800EF45FD /* HomeScreen.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		306980C62FB34A9800EF45FD /* LivePlan */ = {
+			isa = PBXGroup;
+			children = (
+				306980C52FB34A9800EF45FD /* LivePlanScreen.swift */,
+			);
+			path = LivePlan;
+			sourceTree = "<group>";
+		};
+		306980C82FB34A9800EF45FD /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				306980C72FB34A9800EF45FD /* MenuScreen.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+		306980CA2FB34A9800EF45FD /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				306980C92FB34A9800EF45FD /* OnboardingFlowView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		306980CB2FB34A9800EF45FD /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		306980CE2FB34A9800EF45FD /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				306980CC2FB34A9800EF45FD /* WorkoutEditorScreen.swift */,
+				306980CD2FB34A9800EF45FD /* WorkoutsScreen.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		306980CF2FB34A9800EF45FD /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				306980C02FB34A9800EF45FD /* Coupon */,
+				306980C22FB34A9800EF45FD /* Events */,
+				306980C42FB34A9800EF45FD /* Home */,
+				306980C62FB34A9800EF45FD /* LivePlan */,
+				306980C82FB34A9800EF45FD /* Menu */,
+				306980CA2FB34A9800EF45FD /* Onboarding */,
+				306980CB2FB34A9800EF45FD /* Profile */,
+				306980CE2FB34A9800EF45FD /* Workouts */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		306980D22FB34A9800EF45FD /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				306980D02FB34A9800EF45FD /* FitFlowComponents.swift */,
+				306980D12FB34A9800EF45FD /* WorkoutCardViews.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		306980D42FB34A9800EF45FD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				306980D32FB34A9800EF45FD /* FitFlowModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		306980D62FB34A9800EF45FD /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				306980D52FB34A9800EF45FD /* FitFlowAuxiliaryScreens.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		306980D72FB34A9800EF45FD /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				306980D22FB34A9800EF45FD /* Components */,
+				306980D42FB34A9800EF45FD /* Models */,
+				306980D62FB34A9800EF45FD /* Screens */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		306980E22FB34A9800EF45FD /* 148FitFlow */ = {
+			isa = PBXGroup;
+			children = (
+				306980BE2FB34A9800EF45FD /* Core */,
+				306980CF2FB34A9800EF45FD /* Features */,
+				306980D72FB34A9800EF45FD /* Shared */,
+				306980D82FB34A9800EF45FD /* AppDelegate.swift */,
+				306980D92FB34A9800EF45FD /* Assets.xcassets */,
+				306980DA2FB34A9800EF45FD /* ContentView.swift */,
+				306980DB2FB34A9800EF45FD /* Info.plist */,
+				306980DD2FB34A9800EF45FD /* LaunchScreen.storyboard */,
+				306980DF2FB34A9800EF45FD /* Main.storyboard */,
+				306980E02FB34A9800EF45FD /* SceneDelegate.swift */,
+				306980E12FB34A9800EF45FD /* ViewController.swift */,
+			);
+			path = 148FitFlow;
+			sourceTree = "<group>";
+		};
+		73DA12A3A8519E87486DBC09 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AE65CADAC85FB92C11C61AC2 /* Pods_148FitFlow.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FEE29C8460C623BDE12C00EB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B7E2BFAAC0078523E2C04646 /* Pods-148FitFlow.debug.xcconfig */,
+				A26AA45075A5B9347985C033 /* Pods-148FitFlow.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +283,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 302047932FAB603100A1DCA4 /* Build configuration list for PBXNativeTarget "148FitFlow" */;
 			buildPhases = (
+				95F58F9651AD3D13E6AF055E /* [CP] Check Pods Manifest.lock */,
 				3020477C2FAB603000A1DCA4 /* Sources */,
 				3020477D2FAB603000A1DCA4 /* Frameworks */,
 				3020477E2FAB603000A1DCA4 /* Resources */,
@@ -73,12 +292,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				302047822FAB603000A1DCA4 /* 148FitFlow */,
-			);
 			name = 148FitFlow;
-			packageProductDependencies = (
-			);
 			productName = 148FitFlow;
 			productReference = 302047802FAB603000A1DCA4 /* 148FitFlow.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +313,7 @@
 				};
 			};
 			buildConfigurationList = 3020477B2FAB603000A1DCA4 /* Build configuration list for PBXProject "148FitFlow" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +321,6 @@
 				Base,
 			);
 			mainGroup = 302047772FAB603000A1DCA4;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 302047812FAB603000A1DCA4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +335,92 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				306980F72FB34A9800EF45FD /* Assets.xcassets in Resources */,
+				306980F92FB34A9800EF45FD /* LaunchScreen.storyboard in Resources */,
+				306980FA2FB34A9800EF45FD /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		95F58F9651AD3D13E6AF055E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-148FitFlow-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3020477C2FAB603000A1DCA4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				306980E32FB34A9800EF45FD /* FitFlowRootView.swift in Sources */,
+				306980E42FB34A9800EF45FD /* FitFlowStore.swift in Sources */,
+				306980E52FB34A9800EF45FD /* FitFlowExternalURL.swift in Sources */,
+				306980E62FB34A9800EF45FD /* FitFlowTheme.swift in Sources */,
+				306980E72FB34A9800EF45FD /* CouponScreen.swift in Sources */,
+				306980E82FB34A9800EF45FD /* EventEditorScreen.swift in Sources */,
+				306980E92FB34A9800EF45FD /* HomeScreen.swift in Sources */,
+				306980EA2FB34A9800EF45FD /* LivePlanScreen.swift in Sources */,
+				306980EB2FB34A9800EF45FD /* MenuScreen.swift in Sources */,
+				306980EC2FB34A9800EF45FD /* OnboardingFlowView.swift in Sources */,
+				306980ED2FB34A9800EF45FD /* WorkoutEditorScreen.swift in Sources */,
+				306980EE2FB34A9800EF45FD /* WorkoutsScreen.swift in Sources */,
+				306980EF2FB34A9800EF45FD /* FitFlowComponents.swift in Sources */,
+				306980F02FB34A9800EF45FD /* WorkoutCardViews.swift in Sources */,
+				306980F12FB34A9800EF45FD /* FitFlowModels.swift in Sources */,
+				306980F22FB34A9800EF45FD /* FitFlowAuxiliaryScreens.swift in Sources */,
+				306980F32FB34A9800EF45FD /* AppDelegate.swift in Sources */,
+				306980F42FB34A9800EF45FD /* ContentView.swift in Sources */,
+				306980F52FB34A9800EF45FD /* SceneDelegate.swift in Sources */,
+				306980F62FB34A9800EF45FD /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		306980DD2FB34A9800EF45FD /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				306980DC2FB34A9800EF45FD /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		306980DF2FB34A9800EF45FD /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				306980DE2FB34A9800EF45FD /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		302047942FAB603100A1DCA4 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B7E2BFAAC0078523E2C04646 /* Pods-148FitFlow.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +428,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 148FitFlow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vital Motion Sphere";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-48FitFlow";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sta.v1t16lm0t10nsph;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		302047952FAB603100A1DCA4 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A26AA45075A5B9347985C033 /* Pods-148FitFlow.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +466,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 148FitFlow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vital Motion Sphere";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-48FitFlow";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sta.v1t16lm0t10nsph;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
